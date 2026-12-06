@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>AI-Powered Growth &amp; Automation Company</strong><br />
-  We bring AI, software, and growth strategy together to help businesses work smarter and grow with purpose.
+  We bring AI, software and growth strategy together to help businesses work smarter and grow with purpose.
 </p>
 
 <p align="center">
@@ -20,9 +20,9 @@
 
 ## About Vexlo
 
-Vexlo is an AI-powered growth and automation company. We design practical digital solutions that help organizations simplify operations, make better use of technology, and build for what comes next.
+Vexlo is an AI-powered growth and automation company. We design practical digital solutions that help organizations simplify operations, make better use of technology and build for what comes next.
 
-Our work connects intelligent automation, custom software, and digital growth. We start with the challenge, shape a solution around real needs, and engineer it to evolve with the business.
+Our work connects intelligent automation, custom software and digital growth. We start with the challenge, shape a solution around real needs and engineer it to evolve with the business.
 
 ## What We Do
 
